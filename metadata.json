@@ -1,0 +1,5 @@
+{
+  "name": "DeclutterAI",
+  "description": "AI-powered room organization and decluttering assistant. Upload a photo of your space to get personalized actionable advice.",
+  "requestFramePermissions": []
+}
